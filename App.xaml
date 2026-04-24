@@ -1,0 +1,49 @@
+﻿<Application x:Class="DailyExchangeGit.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:DailyExchangeGit"
+             StartupUri="/Views/MainWindow.xaml">
+    <Application.Resources>
+        
+        <Style x:Key="ButtonStyle" TargetType="Button">
+            <Setter Property="Margin" Value="5 10"/>
+            <Setter Property="Padding" Value="10 5"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="Background" Value="LightGreen"/>
+            <Setter Property="BorderBrush" Value="LightGreen" />
+
+            <!-- Триггеры состояний -->
+            <Style.Triggers>
+                <!-- При наведении мыши -->
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Foreground" Value="DarkBlue" />
+                    <Setter Property="BorderBrush" Value="DarkBlue" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- Стиль заголовка формы ввода параметров запроса  -->
+        <Style x:Key="HeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+        </Style>
+
+        <!-- Стиль текстоввх подсказок формы ввода параметров запроса  -->
+        <Style x:Key="LabelStyle" TargetType="Label">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Width" Value="220"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        </Style>
+
+        <!-- Стиль элемента ввода текста для формы ввода параметров запроса  -->
+        <Style x:Key="NumericStyle" TargetType="TextBox">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Padding" Value="10 5"/>
+            <Setter Property="HorizontalContentAlignment" Value="Right"/>
+        </Style>
+
+    </Application.Resources>
+</Application>
